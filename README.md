@@ -53,9 +53,10 @@ const ikfina = {
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://id.linkedin.com/in/ikfina-arzaqi"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://portofolioikfinaarzaqi.vercel.app/"><img src="https://img.shields.io/badge/UI%2FUX_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:finaadeveloper@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://id.linkedin.com/in/ikfina-arzaqi"><img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://portofolioikfinaarzaqi.vercel.app/"><img src="https://img.shields.io/badge/UI%2FUX_PORTFOLIO-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@IkfinaArzaqi-9a"><img src="https://img.shields.io/badge/YOUTUBE-5B21B6?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="mailto:finaadeveloper@gmail.com"><img src="https://img.shields.io/badge/GMAIL-4C1D95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ## 🛠️ Tech Stack
@@ -91,19 +92,19 @@ const ikfina = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="70%" />
+  <img src="./profile-summary-card-output/dracula/0-profile-details.svg" width="70%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="34%" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/4-productive-time.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="34%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="34%" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="34%" />
+  <img height="190" src="https://github-readme-stats.vercel.app/api?username=finaadeveloper&show_icons=true&bg_color=7C3AED33&border_color=A78BFA&border_radius=16&title_color=C4B5FD&icon_color=A78BFA&text_color=EDE9FE&ring_color=A78BFA" />
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=finaadeveloper&layout=compact&bg_color=7C3AED33&border_color=A78BFA&border_radius=16&title_color=C4B5FD&text_color=EDE9FE" />
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=finaadeveloper&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=finaadeveloper&theme=dracula&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12"/>
 </p>
