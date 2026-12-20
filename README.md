@@ -91,17 +91,16 @@ const ikfina = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="70%" />
+  <img src="./profile-summary-card-output/dracula/0-profile-details.svg" width="70%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="34%" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/1-repos-per-language.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/4-productive-time.svg" width="34%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="34%" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/3-stats.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="34%" />
 </p>
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
