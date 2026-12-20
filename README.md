@@ -4,6 +4,10 @@
 
 ## 🎯 About Me
 
+<table>
+<tr>
+<td width="60%">
+
 ```js
 const ikfina = {
   role: "Mobile & Web Developer",
@@ -29,8 +33,22 @@ const ikfina = {
 };
 ```
 
-> *"Programs must be written for people to read, and only incidentally for machines to execute."*
-> — Harold Abelson
+</td>
+<td width="40%" rowspan="2" align="center">
+
+<img src="./foto.jpg" width="100%" />
+
+</td>
+</tr>
+<tr>
+<td>
+
+> *"The future belongs to those who believe in the beauty of their dreams."*
+> — Eleanor Roosevelt
+
+</td>
+</tr>
+</table>
 
 ## 📫 Connect With Me
 
