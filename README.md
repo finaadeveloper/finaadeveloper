@@ -52,7 +52,7 @@ const ikfina = {
 
 ## 📫 Connect With Me
 
-<p>
+<p align="center">
   <a href="https://id.linkedin.com/in/ikfina-arzaqi"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://portofolioikfinaarzaqi.vercel.app/"><img src="https://img.shields.io/badge/UI%2FUX_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="mailto:finaadeveloper@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -60,31 +60,32 @@ const ikfina = {
 
 ## 🛠️ Tech Stack
 
-<table>
-  <tr><th><sub>Bidang</sub></th><th><sub>Teknologi / Skill</sub></th></tr>
-  <tr><td><sub>Programming</sub></td><td><sub>Python, Dart, PHP, SQL</sub></td></tr>
-  <tr><td><sub>Mobile Development</sub></td><td><sub>Flutter, Firebase</sub></td></tr>
-  <tr><td><sub>Web Development</sub></td><td><sub>Laravel</sub></td></tr>
-  <tr><td><sub>Data Analytics</sub></td><td><sub>Excel, Power BI, Tableau</sub></td></tr>
-  <tr><td><sub>Database</sub></td><td><sub>MySQL, Oracle SQL</sub></td></tr>
-  <tr><td><sub>UI/UX Design</sub></td><td><sub>Figma, User Research, Prototyping</sub></td></tr>
-  <tr><td><sub>Machine Learning</sub></td><td><sub>Classification, KNN, SVM, Random Forest</sub></td></tr>
-  <tr><td><sub>IoT</sub></td><td><sub>ESP32, Arduino IDE, Firebase</sub></td></tr>
-  <tr><td><sub>Tools</sub></td><td><sub>Git, GitHub, Google Colab</sub></td></tr>
-</table>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,dart,php,mysql,flutter,firebase,laravel,figma,arduino,git,github,vscode&perline=12" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,php,dart,flutter,firebase,laravel,mysql,mongodb,figma,arduino,unity,linux,git,github,vscode,discord&perline=10" />
 </p>
 
-<p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NUMPY-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MACHINE_LEARNING-7A3EDB?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GOOGLE_COLAB-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
   <img src="https://img.shields.io/badge/TABLEAU-E97627?style=flat-square&logo=tableau&logoColor=white"/>
   <img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
   <img src="https://img.shields.io/badge/ORACLE_SQL-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GOOGLE_COLAB-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CISCO-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VUFORIA-00A859?style=flat-square"/>
+  <img src="https://img.shields.io/badge/CAPCUT-000000?style=flat-square&logo=capcut&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CLAUDE-D97757?style=flat-square&logo=claude&logoColor=white"/>
 </p>
 
 ## 📊 GitHub Analytics
