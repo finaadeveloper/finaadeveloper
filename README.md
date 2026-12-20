@@ -10,6 +10,7 @@
 
 ```js
 const ikfina = {
+  student : "Informatics Engineering | Electrical Engineering"
   role: "Mobile & Web Developer",
   location: "Indonesia 🇮🇩",
 
