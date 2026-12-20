@@ -1,46 +1,104 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Honey%20pot/3D/honey_pot_3d.png" width="110" />
-<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Honeybee/3D/honeybee_3d.png" width="110" />
-<img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Teddy%20bear/3D/teddy_bear_3d.png" width="110" />
-
-![header](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,14,6&height=220&section=header&text=Hai%2C%20aku%20Fina!&fontSize=50&fontColor=5D4037&stroke=F5B700&strokeWidth=2&animation=fadeIn)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D99A00&center=true&vCenter=true&width=450&lines=Mobile+Developer;Flutter+%7C+Laravel;Lagi+bikin+Madu)](https://git.io/typing-svg)
+![banner](https://capsule-render.vercel.app/api?type=rect&color=0:1b2a41,100:324a5f&height=170&section=header&text=FINA%20DEVELOPER&fontSize=48&fontColor=ffffff&fontAlign=65&fontAlignY=45&desc=Mobile%20Developer%20%7C%20Web%20Developer%20%7C%20IoT%20%7C%20Data%20Analytics%20%7C%20UI%2FUX&descSize=14&descAlignY=68&descAlign=65)
 
 </div>
 
-## 🐝 Tentang Aku
-- 🍯 Sedang membangun **Madu**, asisten harian berbasis Flutter
-- 🌍 Tertarik pada mobile dev, UI/UX, dan IoT
-- 🌱 Sedang belajar: Flutter, Laravel
+## 🎯 About Me
+
+<table>
+<tr>
+<td width="55%">
+
+```js
+const fina = {
+  role: "Mobile & Web Developer",
+  location: "Indonesia 🇮🇩",
+
+  building: [
+    "Madu - Asisten Harianku",
+    "Aplikasi Pelaporan Sampah",
+  ],
+
+  learning: [
+    "Machine Learning",
+    "IoT Systems",
+    "Data Analytics",
+  ],
+
+  tech: {
+    mobile: ["Flutter", "Dart", "Firebase"],
+    web: ["Laravel", "PHP", "MySQL"],
+    data: ["Python", "Power BI", "Tableau"],
+    iot: ["ESP32", "Arduino IDE"],
+  },
+};
+```
+
+> *"Programs must be written for people to read, and only incidentally for machines to execute."*
+> — Harold Abelson
+
+</td>
+<td width="45%" align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR-REPO/main/assets/about.png" width="100%" />
+
+</td>
+</tr>
+</table>
+
+## 📫 Connect With Me
+
+<p>
+  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="mailto:EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
 ## 🛠️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,laravel,php,figma,git,github&theme=light" />
+
+| Bidang | Teknologi / Skill |
+|--------|--------|
+| Programming | Python, Dart, PHP, SQL |
+| Mobile Development | Flutter, Firebase |
+| Web Development | Laravel |
+| Data Analytics | Excel, Power BI, Tableau |
+| Database | MySQL, Oracle SQL |
+| UI/UX Design | Figma, User Research, Prototyping |
+| Machine Learning | Classification, KNN, SVM, Random Forest |
+| IoT | ESP32, Arduino IDE, Firebase |
+| Tools | Git, GitHub, Google Colab |
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,dart,php,mysql,flutter,firebase,laravel,figma,arduino,git,github,vscode&perline=12" />
 </p>
 
-## 📊 Statistik
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=finaadeveloper&show_icons=true&bg_color=FFF8E1&title_color=F5B700&icon_color=F5B700&text_color=5D4037&border_color=F5B700"/>
+<p>
+  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TABLEAU-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ORACLE_SQL-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GOOGLE_COLAB-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 </p>
 
-## 🧊 Grafik Kontribusi 3D
+## 📊 GitHub Analytics
+
 <p align="center">
-  <img src="./profile-3d-contrib/profile-custom.svg" width="100%" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
 </p>
 
-<!--
-**finaadeveloper/finaadeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🏆 GitHub Trophies
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=finaadeveloper&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12"/>
+</p>
