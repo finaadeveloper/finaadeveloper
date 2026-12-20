@@ -1,17 +1,11 @@
 <div align="center">
-
-![banner](https://capsule-render.vercel.app/api?type=rect&color=0:1b2a41,100:324a5f&height=170&section=header&text=FINA%20DEVELOPER&fontSize=48&fontColor=ffffff&fontAlign=65&fontAlignY=45&desc=Mobile%20Developer%20%7C%20Web%20Developer%20%7C%20IoT%20%7C%20Data%20Analytics%20%7C%20UI%2FUX&descSize=14&descAlignY=68&descAlign=65)
-
+  <img src="./banner.png" width="100%" />
 </div>
 
 ## 🎯 About Me
 
-<table>
-<tr>
-<td width="55%">
-
 ```js
-const fina = {
+const ikfina = {
   role: "Mobile & Web Developer",
   location: "Indonesia 🇮🇩",
 
@@ -37,15 +31,6 @@ const fina = {
 
 > *"Programs must be written for people to read, and only incidentally for machines to execute."*
 > — Harold Abelson
-
-</td>
-<td width="45%" align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR-REPO/main/assets/about.png" width="100%" />
-
-</td>
-</tr>
-</table>
 
 ## 📫 Connect With Me
 
@@ -86,15 +71,15 @@ const fina = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="70%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="34%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="34%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="34%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="34%" />
 </p>
 
 ## 🏆 GitHub Trophies
