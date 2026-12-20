@@ -35,24 +35,25 @@ const ikfina = {
 ## 📫 Connect With Me
 
 <p>
-  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="mailto:EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://id.linkedin.com/in/ikfina-arzaqi"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://portofolioikfinaarzaqi.vercel.app/"><img src="https://img.shields.io/badge/UI%2FUX_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="mailto:finaadeveloper@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ## 🛠️ Tech Stack
 
-| Bidang | Teknologi / Skill |
-|--------|--------|
-| Programming | Python, Dart, PHP, SQL |
-| Mobile Development | Flutter, Firebase |
-| Web Development | Laravel |
-| Data Analytics | Excel, Power BI, Tableau |
-| Database | MySQL, Oracle SQL |
-| UI/UX Design | Figma, User Research, Prototyping |
-| Machine Learning | Classification, KNN, SVM, Random Forest |
-| IoT | ESP32, Arduino IDE, Firebase |
-| Tools | Git, GitHub, Google Colab |
+<table>
+  <tr><th><sub>Bidang</sub></th><th><sub>Teknologi / Skill</sub></th></tr>
+  <tr><td><sub>Programming</sub></td><td><sub>Python, Dart, PHP, SQL</sub></td></tr>
+  <tr><td><sub>Mobile Development</sub></td><td><sub>Flutter, Firebase</sub></td></tr>
+  <tr><td><sub>Web Development</sub></td><td><sub>Laravel</sub></td></tr>
+  <tr><td><sub>Data Analytics</sub></td><td><sub>Excel, Power BI, Tableau</sub></td></tr>
+  <tr><td><sub>Database</sub></td><td><sub>MySQL, Oracle SQL</sub></td></tr>
+  <tr><td><sub>UI/UX Design</sub></td><td><sub>Figma, User Research, Prototyping</sub></td></tr>
+  <tr><td><sub>Machine Learning</sub></td><td><sub>Classification, KNN, SVM, Random Forest</sub></td></tr>
+  <tr><td><sub>IoT</sub></td><td><sub>ESP32, Arduino IDE, Firebase</sub></td></tr>
+  <tr><td><sub>Tools</sub></td><td><sub>Git, GitHub, Google Colab</sub></td></tr>
+</table>
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,dart,php,mysql,flutter,firebase,laravel,figma,arduino,git,github,vscode&perline=12" />
