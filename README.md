@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" width="100%" height="89" />
+  <img src="./banner.png" width="100%" height="150" />
 </div>
 
 ## 🎯 About Me
