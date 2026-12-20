@@ -101,6 +101,12 @@ const ikfina = {
   <img src="./profile-summary-card-output/dracula/3-stats.svg" width="34%" />
   <img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="34%" />
 </p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/finaadeveloper/finaadeveloper/output/github-snake.svg" width="100%" />
+</p>
 ## 🏆 GitHub Trophies
 
 <p align="center">
