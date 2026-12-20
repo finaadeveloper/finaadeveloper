@@ -90,18 +90,16 @@ const ikfina = {
 
 ## 📊 GitHub Analytics
 
-## 📊 GitHub Analytics
-
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=finaadeveloper&theme=dark&bg_color=7C3AED55&border_color=C4B5FD&title_color=E9D5FF&text_color=F5F3FF&icon_color=C4B5FD&chart_color=A78BFA" width="70%" />
+  <img src="./profile-summary-card-output/dracula/0-profile-details.svg" width="70%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=finaadeveloper&theme=dark&bg_color=7C3AED55&border_color=C4B5FD&title_color=E9D5FF&text_color=F5F3FF&icon_color=C4B5FD&chart_color=A78BFA" width="34%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=finaadeveloper&theme=dark&utcOffset=7&timeZone=Asia/Jakarta&bg_color=7C3AED55&border_color=C4B5FD&title_color=E9D5FF&text_color=F5F3FF&icon_color=C4B5FD&chart_color=A78BFA" width="34%" />
+  <img src="./profile-summary-card-output/dracula/1-repos-per-language.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/4-productive-time.svg" width="34%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=finaadeveloper&theme=dark&bg_color=7C3AED55&border_color=C4B5FD&title_color=E9D5FF&text_color=F5F3FF&icon_color=C4B5FD&chart_color=A78BFA" width="34%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=finaadeveloper&theme=dark&bg_color=7C3AED55&border_color=C4B5FD&title_color=E9D5FF&text_color=F5F3FF&icon_color=C4B5FD&chart_color=A78BFA" width="34%" />
+  <img src="./profile-summary-card-output/dracula/3-stats.svg" width="34%" />
+  <img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" width="34%" />
 </p>
 ## 🏆 GitHub Trophies
 
