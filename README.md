@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./banner.png" width="100%" height="150" />
+  <img src="./pixel-banner.svg" width="100%" />
+  <img src="./now-building.svg" width="100%" />
 </div>
 
 ## 🎯 About Me
